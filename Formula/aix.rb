@@ -2,28 +2,28 @@
 class Aix < Formula
   desc "Launch AI coding tools with the right AI gateway profile and credentials"
   homepage "https://github.com/get-aix/aix"
-  version "1.0.3"
+  version "1.1.0"
   license "AGPL-3.0-only"
 
   on_macos do
     on_arm do
-      url "https://github.com/get-aix/aix/releases/download/v1.0.3/aix-aarch64-apple-darwin"
-      sha256 "1427857069b51512fec3449f22ca9d9b905492cbea75fe86b764b7dbe228d828"
+      url "https://github.com/get-aix/aix/releases/download/v1.1.0/aix-aarch64-apple-darwin"
+      sha256 "045569168f402f7c37f133a87c1403252c36d903267721f722fbaf8a6148b989"
     end
     on_intel do
-      url "https://github.com/get-aix/aix/releases/download/v1.0.3/aix-x86_64-apple-darwin"
-      sha256 "9adb4eb9424542774387f8b2841ee0557118f9af844efb2cb5699159c4661c28"
+      url "https://github.com/get-aix/aix/releases/download/v1.1.0/aix-x86_64-apple-darwin"
+      sha256 "095ac31ee2fe7f45a06f92dde90cf33f2a57e1854b1f89d6062cd15b71e72fa4"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/get-aix/aix/releases/download/v1.0.3/aix-aarch64-unknown-linux-musl"
-      sha256 "acff590f7b356fc6fadce62fdbb2beb6d8087cbacb405ec1f565d911c87bc959"
+      url "https://github.com/get-aix/aix/releases/download/v1.1.0/aix-aarch64-unknown-linux-musl"
+      sha256 "2f9db1da686c57a022894202af7edc0569a2a9e6595b8998b91b4537e5f13689"
     end
     on_intel do
-      url "https://github.com/get-aix/aix/releases/download/v1.0.3/aix-x86_64-unknown-linux-musl"
-      sha256 "efd5147ba5d146b3956007c9913aca117111ac0cb6fad9e1089ee6300703098a"
+      url "https://github.com/get-aix/aix/releases/download/v1.1.0/aix-x86_64-unknown-linux-musl"
+      sha256 "2fdede60eae150358b8086a62237282addbe2915be55507ba60c0d2e608c7e0a"
     end
   end
 
